@@ -310,6 +310,35 @@
     "last_checked": "2026-06-23"
   },
   {
+    "id": "sno-ai/agent-skills",
+    "name": "agent-skills",
+    "url": "https://github.com/sno-ai/agent-skills",
+    "owner": "sno-ai",
+    "description_raw": "Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by another vendor's AI, a handover before a usage limit stops the work, less code, and \"done\" proven by a real run.",
+    "summary_en": "Provides a CLI mechanism (npx skills add) to attach ready‑made AI agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes, enabling peer review, automated handoff before usage limits, scheduled tasks and status briefs.",
+    "summary_ru": "Предлагает CLI‑инструмент (npx skills add) для подключения готовых навыков AI‑агентов к Claude Code, Codex, Antigravity, Grok, OpenCode и Hermes, позволяя проводить peer‑review, автоматически передавать задачи при лимитах и планировать выполнение.",
+    "category": "productivity",
+    "tags": [
+      "useful",
+      "cli",
+      "agent-skills",
+      "maintained"
+    ],
+    "stars": 884,
+    "forks": 645,
+    "last_commit_at": "2026-12-16T16:38:01Z",
+    "created_at": "2026-10-01T04:18:51Z",
+    "ci_status": "unknown",
+    "health": "active",
+    "verdict": "useful",
+    "verdict_reason_en": "The README gives concrete, reproducible commands (e.g., `npx skills add sno-ai/agent-skills`) and describes specific actions such as peer‑review, rotate‑agent handoff, scheduled `heartbeat` tasks and `away brief` reports. The last commit date (2026‑12‑16) is recent, the repo is not archived, and the Apache‑2.0 license imposes no usage restrictions. No paid backend or crypto requirements are evident.",
+    "verdict_reason_ru": "В README указаны реальные команды (`npx skills add …`) и пошаговые сценарии (peer‑review, rotate‑agent, планируемые задачи, отчёты о бездействии). Последняя коммит‑дата — 2026‑12‑16, репозиторий не заархивирован, лицензия Apache‑2.0 не ограничивает использование, и нет указаний на платный backend или криптовалютные требования.",
+    "risk_flags": [],
+    "source": "awesome-list",
+    "first_seen": "2026-12-17",
+    "last_checked": "2026-12-17"
+  },
+  {
     "id": "openartifactsai/open-artifacts",
     "name": "open-artifacts",
     "url": "https://github.com/openartifactsai/open-artifacts",
