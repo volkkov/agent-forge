@@ -310,6 +310,36 @@
     "last_checked": "2026-06-23"
   },
   {
+    "id": "gebruder/wirken",
+    "name": "wirken",
+    "url": "https://github.com/gebruder/wirken",
+    "owner": "gebruder",
+    "description_raw": "The enterprise gateway for autonomous agents. Identity management, per-channel isolation, credential vault, per-session tamper-evident audit log.",
+    "summary_en": "Wirken is a self‑hosted, single‑binary gateway that mediates between user messaging channels and autonomous AI agents, enforcing credential vaulting, per‑session audit logs, sandboxed execution, and least‑privilege permissions.",
+    "summary_ru": "Wirken es una puerta de enlace auto‑hosteada de un solo binario que media entre canales de mensajería y agentes de IA autónomos, aplicando un vault de credenciales, registros de auditoría por sesión, ejecución en contenedores aislados y permisos de menor privilegio.",
+    "category": "content-video",
+    "tags": [
+      "useful",
+      "maintained",
+      "secure",
+      "enterprise",
+      "rust"
+    ],
+    "stars": 227,
+    "forks": 18,
+    "last_commit_at": "2026-12-26T23:10:36Z",
+    "created_at": "2026-03-25T07:40:19Z",
+    "ci_status": "unknown",
+    "health": "active",
+    "verdict": "useful",
+    "verdict_reason_en": "The README provides concrete installation steps, verifiable installer checksums, and detailed technical descriptions of credential vaulting, audit logging, sandboxing, and permission tiers, indicating a reproducible mechanism. The last commit was made on 2026-12-26, the repo is not archived, and there are no red flags such as hidden paid services or misleading claims.",
+    "verdict_reason_ru": "El README incluye pasos de instalación concretos, sumas de verificación del instalador y descripciones técnicas detalladas de vault de credenciales, registro de auditoría, sandbox y permisos, lo que indica un mecanismo reproducible. El último commit fue el 2026-12-26, el repositorio no está archivado y no hay señales de riesgo como servicios pagos ocultos o afirmaciones engañosas.",
+    "risk_flags": [],
+    "source": "github-search",
+    "first_seen": "2026-12-26",
+    "last_checked": "2026-12-26"
+  },
+  {
     "id": "mvanhorn/cli-printing-press",
     "name": "cli-printing-press",
     "url": "https://github.com/mvanhorn/cli-printing-press",
