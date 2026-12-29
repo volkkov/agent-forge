@@ -310,6 +310,68 @@
     "last_checked": "2026-06-23"
   },
   {
+    "id": "bergside/flowbite",
+    "name": "flowbite",
+    "url": "https://github.com/bergside/flowbite",
+    "owner": "bergside",
+    "description_raw": "Open-source UI component library and front-end development framework based on Tailwind CSS",
+    "summary_en": "Flowbite provides a set of Tailwind CSS-based UI components that can be installed via npm or CDN and used through data‑attribute markup to add interactive elements to web pages.",
+    "summary_ru": "Flowbite 提供一套基于 Tailwind CSS 的 UI 组件，可通过 npm 或 CDN 安装，并使用 data‑attribute 语法为网页添加交互元素。",
+    "category": "finance-ops",
+    "tags": [
+      "ui-components",
+      "tailwindcss",
+      "npm",
+      "cdn",
+      "front-end",
+      "open-source"
+    ],
+    "stars": 9435,
+    "forks": 880,
+    "last_commit_at": "2026-12-29T21:21:07Z",
+    "created_at": "2021-07-28T15:21:50Z",
+    "ci_status": "unknown",
+    "health": "active",
+    "verdict": "useful",
+    "verdict_reason_en": "The README details concrete, reproducible steps (npm install, CSS import, JS inclusion, data‑attribute usage) and the repository is not archived with a recent last‑push date and active release badges, indicating ongoing maintenance. No paid backend, misleading claims, or restrictive licensing are evident.",
+    "verdict_reason_ru": "README 给出了具体可复现的安装和使用步骤，且仓库未归档、最近有提交且发布徽标活跃，说明项目仍在维护。没有付费后端、误导性宣传或限制使用的许可证。",
+    "risk_flags": [],
+    "source": "github-search",
+    "first_seen": "2026-12-29",
+    "last_checked": "2026-12-29"
+  },
+  {
+    "id": "antinet-ai/gloamy",
+    "name": "gloamy",
+    "url": "https://github.com/antinet-ai/gloamy",
+    "owner": "antinet-ai",
+    "description_raw": "Safe and secure on device agent",
+    "summary_en": "gloamy is a CLI-based on-device AI agent with commands for model onboarding, task execution, and background service management. It installs via shell script and operates through a `gloamy` binary.",
+    "summary_ru": "gloamy — CLI-агент для локального запуска ИИ: установка через скрипт, онбординг моделей, выполнение задач и управление фоновым сервисом командой `gloamy`.",
+    "category": "dev-tools",
+    "tags": [
+      "cli-agent",
+      "on-device-ai",
+      "local-llm",
+      "service-manager"
+    ],
+    "stars": 75,
+    "forks": 17,
+    "last_commit_at": "2026-12-29T21:19:35Z",
+    "created_at": "2026-03-09T11:14:01Z",
+    "ci_status": "unknown",
+    "health": "active",
+    "verdict": "useful",
+    "verdict_reason_en": "The README shows concrete, reproducible installation steps (curl|sh, PowerShell), specific CLI commands (`onboard`, `agent`, `service`), and a structured documentation site. Stars (75) and forks (17) with a recent last-pushed date (2026-12-29) and no archival notice indicate active maintenance. No buzzword-heavy claims or hidden paid backend are visible in the excerpt.",
+    "verdict_reason_ru": "README содержит конкретные шаги установки, конкретные CLI-команды (`onboard`, `agent`, `service`) и ссылки на документацию. 75 звёзд, 17 форков, недавний коммит (2026-12-29) и отсутствие архивации говорят об активной поддержке. В выдержке нет маркетингового шума и признаков скрытого платного бэкенда.",
+    "risk_flags": [
+      "install-via-curl-pipe-sh"
+    ],
+    "source": "github-search",
+    "first_seen": "2026-12-29",
+    "last_checked": "2026-12-29"
+  },
+  {
     "id": "dsadd4/agentfiguregallery",
     "name": "AgentFigureGallery",
     "url": "https://github.com/Dsadd4/AgentFigureGallery",
